@@ -1,0 +1,30 @@
+nav ul{
+    list-style-type: none;
+    display: flex;
+    background: #eccccc;
+    gap: 50px;
+    justify-content: space-evenly;
+    
+}
+nav ul li a{
+    text-decoration:none;
+    color: rgb(46, 70, 70);
+    display: inline-block;padding: 20px;
+}
+nav ul li a:hover {
+    background-color: #fdff6d
+    ;border-radius: 40px;
+    color: blue;
+
+}
+.cf{
+     width: 700px;
+    height: 40px; 
+    background-color: rgb(189, 189, 240);
+    color: rgb(161, 6, 6);
+    display: flex;
+    justify-content: center; 
+    text-align: center;
+    
+    align-items: center; 
+}
